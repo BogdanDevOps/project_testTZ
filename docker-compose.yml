@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  importer:
+    build: .
+    container_name: gsheet-importer
+    ports:
+      - "5000:5000"
+    environment:
+      - GRIST_URL=http://192.168.0.116:8484
+      - API_KEY=101592dc0804e5e39bd94d0f732705ec45d06cd0
+      - DOC_ID=r5bS3bD3MFVXc4rN3wcNfA
+      - TABLE=тест
+      - SHEET_ID=1CTzeT3A3P3W1eKLwLCu2zc7LAJDTNoxa9PC7ZDQoFhg
+      - SYNC_INTERVAL=30

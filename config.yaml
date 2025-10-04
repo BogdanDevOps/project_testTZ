@@ -1,0 +1,14 @@
+# Доступ к Grist
+grist:
+  url: "http://192.168.0.116:8484"
+  api_key: "101592dc0804e5e39bd94d0f732705ec45d06cd0"
+
+sync_interval: 30 # Интервал синхронизации, в секундах
+
+# Список таблиц, просто добавляем точно такой же список но с новыми доступами
+tables:
+  - name: "Таблица 1"
+    google_sheet_id: "1CTzeT3A3P3W1eKLwLCu2zc7LAJDTNoxa9PC7ZDQoFhg"  # google_sheet_id: "GOOGLE SHEET ID"
+    grist_doc_id: "r5bS3bD3MFVXc4rN3wcNfA"  # grist_doc_id: "GRIST DOC ID"
+    enabled: true # используем или нет данную таблицу
+  
